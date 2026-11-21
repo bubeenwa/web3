@@ -4,6 +4,7 @@ A lightweight developer playground for building, deploying, and interacting with
 
 This project provides:
 
+
 - A sample Soroban guestbook contract written in Rust
 - A local development flow for compiling the contract to WASM
 - A Next.js frontend for inspecting a WASM artifact and preparing deployment steps
