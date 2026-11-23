@@ -2,7 +2,7 @@
 
 A lightweight developer playground for building, deploying, and interacting with Soroban smart contracts from a polished Next.js + Tailwind + TypeScript interface.
 
-This project provides:
+This project provides::
 
 
 - A sample Soroban guestbook contract written in Rust
